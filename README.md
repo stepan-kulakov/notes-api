@@ -1,5 +1,6 @@
-@'
 # notes-api
+
+![Tests](https://github.com/stepan-kulakov/notes-api/actions/workflows/tests.yml/badge.svg)
 
 A small REST API for notes built with FastAPI and SQLite. It supports creating, reading, searching, updating and deleting notes, validates all input, and is covered by automated pytest tests. Interactive API documentation is generated automatically.
 
@@ -76,4 +77,3 @@ The tests use a temporary database for every test and cover creating, listing, s
 ## Technologies
 
 Python, FastAPI, Pydantic, SQLite, pytest
-'@ | Set-Content README.md -Encoding ascii
